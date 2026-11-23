@@ -5,24 +5,30 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/style.css">
-    <title>Games — FNaF Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <title>FNaF Archive</title>
 </head>
 <body>
-
     <header>
-
         <a href="index.html">
-            FNaF Archive
+            FNaF <span class="red">Archive</span>
         </a>
-
+        <input type="checkbox" id="menu-checkbox" class="menu-checkbox">
+            <label for="menu-checkbox" class="menu-toggle">
+                <span class="material-symbols-outlined icon-menu">menu</span>
+                <span class="material-symbols-outlined icon-close">close</span>
+            </label>
         <nav>
             <a href="index.html">Home</a>
             <a href="games.html">Games</a>
             <a href="characters.html">Characters</a>
-            <a href="story.html">Story</a>
+            <a href="story.html" class="active">Story</a>
             <a href="about.html">About</a>
         </nav>
-
     </header>
     <main>
 
@@ -34,11 +40,9 @@
 
     </main>
     <footer>
-
         <p>
-            FNaF Archive — Student Fan Project
+            FNaF Archive — Student Fan Project <br> By <a href="https://github.com/PecaArtem/pdaw-2026" target="_blank"><span class="red">Peca Artem</span></a>
         </p>
-
     </footer>
 </body>
 </html>

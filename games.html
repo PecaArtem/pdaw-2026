@@ -5,7 +5,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/style.css">
-    <link rel="script" href="js/games.js">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
@@ -32,14 +31,65 @@
         </nav>
     </header>
     <main>
+    <section class="games">
         <h1>Games</h1>
         <p>The first four Five Nights at Freddy's games.</p>
-        
+        <div class="filter-buttons">
+            <button type="button" class="filter-button active" data-filter="all">All</button>
+            <button type="button" class="filter-button" data-filter="fnaf1">FNaF 1</button>
+            <button type="button" class="filter-button" data-filter="fnaf2">FNaF 2</button>
+            <button type="button" class="filter-button" data-filter="fnaf3">FNaF 3</button>
+            <button type="button" class="filter-button" data-filter="fnaf4">FNaF 4</button>
+            <button type="button" class="filter-button" data-filter="favorites">♥ Favourites (<span id="fav-count">0</span>)</button>
+        </div>
+        <div class="games-grid">
+            <article class="game-card" data-game="fnaf1">
+                <img src="assets/images/fnaf1game.png" alt="Five Nights at Freddy's 1">
+                <h3>FNaF 1</h3>
+                <p>2014 · Freddy Fazbear's Pizza</p>
+                <p>You are the night guard for five nights. Watch the cameras, manage limited power and close the doors.</p>
+                <p><span class="bold">Key characters:</span> Freddy, Bonnie, Chica, Foxy</p>
+                <button type="button" class="button-details" data-game="fnaf1">View details</button>
+                <button type="button" class="button-favorite" data-game="fnaf1">♡ Favourite</button>
+            </article>
+            <article class="game-card" data-game="fnaf2">
+                <img src="assets/images/fnaf2game.png" alt="Five Nights at Freddy's 2">
+                <h3>FNaF 2</h3>
+                <p>2014 · A newer pizzeria location</p>
+                <p>There are no doors. Use a flashlight and the Freddy mask, and keep the music box wound.</p>
+                <p><span class="bold">Key characters:</span> Toy Freddy, Toy Bonnie, Toy Chica, Mangle</p>
+                <button type="button" class="button-details" data-game="fnaf2">View details</button>
+                <button type="button" class="button-favorite" data-game="fnaf2">♡ Favourite</button>
+            </article>
+            <article class="game-card" data-game="fnaf3">
+                <img src="assets/images/fnaf3game.png" alt="Five Nights at Freddy's 3">
+                <h3>FNaF 3</h3>
+                <p>2015 · Fazbear's Fright attraction</p>
+                <p>One main threat hunts you while you maintain cameras and ventilation systems.</p>
+                <p><span class="bold">Key characters:</span> Springtrap, Phantom animatronics</p>
+                <button type="button" class="button-details" data-game="fnaf3">View details</button>
+                <button type="button" class="button-favorite" data-game="fnaf3">♡ Favourite</button>
+            </article>
+            <article class="game-card" data-game="fnaf4">
+                <img src="assets/images/fnaf4game.png" alt="Five Nights at Freddy's 4">
+                <h3>FNaF 4</h3>
+                <p>2015 · A child's bedroom</p>
+                <p>No cameras. Listen closely, check doors, closet and bed, and use the flashlight sparingly.</p>
+                <p><span class="bold">Key characters:</span> Nightmare Freddy, Nightmare Bonnie</p>
+                <button type="button" class="button-details" data-game="fnaf4">View details</button>
+                <button type="button" class="button-favorite" data-game="fnaf4">♡ Favourite</button>
+            </article>
+        </div>
+
+    </section>
+
+    
     </main>
     <footer>
         <p>
             FNaF Archive — Student Fan Project <br> By <a href="https://github.com/PecaArtem/pdaw-2026" target="_blank"><span class="red">Peca Artem</span></a>
         </p>
     </footer>
+<script src="js/games.js"></script>
 </body>
 </html>

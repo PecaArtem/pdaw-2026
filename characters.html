@@ -31,18 +31,170 @@
         </nav>
     </header>
     <main>
+        <section class="characters">
+            <h1>Characters</h1>
+            <p>Key animatronics and figures from the first four Five Nights at Freddy's games.</p>
+            <div class="searth-filters">
+                <div class="character-search">
+                    <label for="character-search-input">Search characters</label>
+                    <input type="text" id="character-search-input" placeholder="Type a name, e.g. Marionette">
+                </div>
 
-        <h1>Characters</h1>
+                <div class="filter-buttons">
+                    <button type="button" class="filter-button active" data-filter="all">All</button>
+                    <button type="button" class="filter-button" data-filter="fnaf1">FNaF 1</button>
+                    <button type="button" class="filter-button" data-filter="fnaf2">FNaF 2</button>
+                    <button type="button" class="filter-button" data-filter="fnaf3">FNaF 3</button>
+                    <button type="button" class="filter-button" data-filter="fnaf4">FNaF 4</button>
+                    <button type="button" class="filter-button" data-filter="favorites">♥ Favourites (<span id="fav-count">0</span>)</button>
+                </div>
 
-        <p>
-            Explore important characters from the first four FNaF games.
-        </p>
+                <div class="characters-grid">
+                    <article class="character-card" data-game="fnaf1" data-character="freddy" data-name="freddy fazbear">
+                        <div class="character-mini">
+                            <img src="assets/images/characters/freddy.png" alt="Freddy Fazbear">
+                        </div>
+                        <h3>Freddy Fazbear</h3>
+                        <span class="character-game">FNaF 1</span>
+                        <p>The bear and lead singer of the pizzeria band.</p>
+                        <button type="button" class="button-favorite" data-character="freddy">♡ Favourite</button>
+                    </article>
+                    <article class="character-card" data-game="fnaf1" data-character="bonnie" data-name="bonnie">
+                        <div class="character-mini">
+                            <img src="assets/images/characters/bonnie.png" alt="Bonnie">
+                        </div>
+                        <h3>Bonnie</h3>
+                        <span class="character-game">FNaF 1</span>
+                        <p>The rabbit animatronic who plays guitar.</p>
+                        <button type="button" class="button-favorite" data-character="bonnie">♡ Favourite</button>
+                    </article>
 
+                    <article class="character-card" data-game="fnaf1" data-character="chica" data-name="chica">
+                        <div class="character-mini">
+                            <img src="assets/images/characters/chica.png" alt="Chica">
+                        </div>
+                        <h3>Chica</h3>
+                        <span class="character-game">FNaF 1</span>
+                        <p>The chicken animatronic, always carrying a cupcake.</p>
+                        <button type="button" class="button-favorite" data-character="chica">♡ Favourite</button>
+                    </article>
+
+                    <article class="character-card" data-game="fnaf1" data-character="foxy" data-name="foxy">
+                        <div class="character-mini">
+                            <img src="assets/images/characters/foxy.png" alt="Foxy">
+                        </div>
+                        <h3>Foxy</h3>
+                        <span class="character-game">FNaF 1</span>
+                        <p>The pirate fox kept behind a curtain in Pirate Cove.</p>
+                        <button type="button" class="button-favorite" data-character="foxy">♡ Favourite</button>
+                    </article>
+
+                    <article class="character-card" data-game="fnaf1" data-character="golden-freddy" data-name="golden freddy">
+                        <div class="character-mini">
+                            <img src="assets/images/characters/golden_freddy.png" alt="Golden Freddy">
+                        </div>
+                        <h3>Golden Freddy</h3>
+                        <span class="character-game">FNaF 1</span>
+                        <p>A golden bear that appears when you least expect it.</p>
+                        <button type="button" class="button-favorite" data-character="golden-freddy">♡ Favourite</button>
+                    </article>
+
+                    <article class="character-card" data-game="fnaf2" data-character="toy-freddy" data-name="toy freddy">
+                        <div class="character-mini">
+                            <img src="assets/images/characters/toy_freddy.png" alt="Toy Freddy">
+                        </div>
+                        <h3>Toy Freddy</h3>
+                        <span class="character-game">FNaF 2</span>
+                        <p>A glossy toy bear from the renovated pizzeria.</p>
+                        <button type="button" class="button-favorite" data-character="toy-freddy">♡ Favourite</button>
+                    </article>
+
+                    <article class="character-card" data-game="fnaf2" data-character="toy-bonnie" data-name="toy bonnie">
+                        <div class="character-mini">
+                            <img src="assets/images/characters/toy_bonnie.png" alt="Toy Bonnie">
+                        </div>
+                        <h3>Toy Bonnie</h3>
+                        <span class="character-game">FNaF 2</span>
+                        <p>A bright blue toy bunny often seen in the vents.</p>
+                        <button type="button" class="button-favorite" data-character="toy-bonnie">♡ Favourite</button>
+                    </article>
+
+                    <article class="character-card" data-game="fnaf2" data-character="toy-chica" data-name="toy chica">
+                        <div class="character-mini">
+                            <img src="assets/images/characters/toy_chica.png" alt="Toy Chica">
+                        </div>
+                        <h3>Toy Chica</h3>
+                        <span class="character-game">FNaF 2</span>
+                        <p>A toy animatronic roaming the party rooms and vents.</p>
+                        <button type="button" class="button-favorite" data-character="toy-chica">♡ Favourite</button>
+                    </article>
+
+                    <article class="character-card" data-game="fnaf2" data-character="mangle" data-name="mangle">
+                        <div class="character-mini">
+                            <img src="assets/images/characters/mangle.png" alt="Mangle">
+                        </div>
+                        <h3>Mangle</h3>
+                        <span class="character-game">FNaF 2</span>
+                        <p>A broken-apart fox animatronic hanging from the ceiling.</p>
+                        <button type="button" class="button-favorite" data-character="mangle">♡ Favourite</button>
+                    </article>
+                    <article class="character-card" data-game="fnaf2" data-character="puppet" data-name="the puppet marionette puppet">
+                        <div class="character-mini">
+                            <img src="assets/images/characters/puppet.png" alt="The Puppet">
+                        </div>
+                        <h3>The Puppet</h3>
+                        <span class="character-game">FNaF 2</span>
+                        <p>A slender figure from the Prize Corner kept inside a music box.</p>
+                        <button type="button" class="button-favorite" data-character="puppet">♡ Favourite</button>
+                    </article>
+                    <article class="character-card" data-game="fnaf3" data-character="springtrap" data-name="springtrap">
+                        <div class="character-mini">
+                            <img src="assets/images/characters/springtrap.png" alt="Springtrap">
+                        </div>
+                        <h3>Springtrap</h3>
+                        <span class="character-game">FNaF 3</span>
+                        <p>A decayed rabbit suit that haunts the attraction.</p>
+                        <button type="button" class="button-favorite" data-character="springtrap">♡ Favourite</button>
+                    </article>
+
+                    <article class="character-card" data-game="fnaf3" data-character="phantom-animatronics" data-name="phantom animatronics">
+                        <div class="character-mini">
+                            <img src="assets/images/characters/phantoms.png" alt="Phantom Animatronics">
+                        </div>
+                        <h3>Phantom Animatronics</h3>
+                        <span class="character-game">FNaF 3</span>
+                        <p>Burned hallucinations that disrupt cameras and ventilation.</p>
+                        <button type="button" class="button-favorite" data-character="phantom-animatronics">♡ Favourite</button>
+                    </article>
+
+                    <article class="character-card" data-game="fnaf4" data-character="nightmare-freddy" data-name="nightmare freddy">
+                        <div class="character-mini">
+                            <img src="assets/images/characters/nightmare_freddy.png" alt="Nightmare Freddy">
+                        </div>
+                        <h3>Nightmare Freddy</h3>
+                        <span class="character-game">FNaF 4</span>
+                        <p>A monstrous version of Freddy from a child's nightmares.</p>
+                        <button type="button" class="button-favorite" data-character="nightmare-freddy">♡ Favourite</button>
+                    </article>
+
+                    <article class="character-card" data-game="fnaf4" data-character="nightmare-bonnie" data-name="nightmare bonnie">
+                        <div class="character-mini">
+                            <img src="assets/images/characters/nightmare_bonnie.png" alt="Nightmare Bonnie">
+                        </div>
+                        <h3>Nightmare Bonnie</h3>
+                        <span class="character-game">FNaF 4</span>
+                        <p>A jagged nightmare rabbit stalking the left hallway.</p>
+                        <button type="button" class="button-favorite" data-character="nightmare-bonnie">♡ Favourite</button>
+                    </article>
+                </div>
+            </div>
+        </section>
     </main>
     <footer>
         <p>
             FNaF Archive — Student Fan Project <br> By <a href="https://github.com/PecaArtem/pdaw-2026" target="_blank"><span class="red">Peca Artem</span></a>
         </p>
     </footer>
+<script src="js/charaters.js"></script>
 </body>
 </html>
